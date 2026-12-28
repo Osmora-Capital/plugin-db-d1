@@ -1,0 +1,26 @@
+{
+	"name": "@osmoramails/plugin-db-d1",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./platform": "./src/platform.ts"
+	},
+	"osmoramails": {
+		"id": "db-d1",
+		"name": "Cloudflare D1",
+		"description": "The D1 database bound to the Worker, and the SQLite file self-hosted installs run on, which has the same shape.",
+		"kind": "provider",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-db-d1"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*",
+		"drizzle-orm": "^0.45.2"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
